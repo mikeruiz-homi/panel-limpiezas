@@ -1,0 +1,8 @@
+# demo-data.json se genera de datos reales (unidades, llegadas): NO subirlo a un repositorio público
+web/demo-data.json
+.env
+*.env
+.DS_Store
+
+# prototipos de diseño con datos reales: no van al repo público
+diseno/
