@@ -152,3 +152,8 @@ grant execute on function public.mi_email(), public.mi_rol(), public.mis_complej
 -- insert into usuarios_aprobados (email, nombre, rol, complejos) values
 --   ('gerente@tuempresa.com', 'Gerencia', 'gerencia', '{}'),
 --   ('encargado1@correo.com', 'Encargado El Doce', 'encargado', array['El Doce']);
+
+-- Motor (Mac): proyectos nuevos de Supabase ya no dan privilegios por defecto a service_role.
+grant usage on schema public to service_role;
+grant select, insert, update, delete on public.usuarios_aprobados, public.propuestas, public.proyeccion, public.plano_unidades, public.decisiones, public.confirmaciones to service_role;
+grant usage, select on all sequences in schema public to service_role;
